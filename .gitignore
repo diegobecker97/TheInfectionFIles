@@ -40,4 +40,5 @@ sysinfo.txt
 Assets/StreamingAssets/crashlytics-build.properties
 
 *.log
-/InfectionFiles/Logs
+
+*.log
