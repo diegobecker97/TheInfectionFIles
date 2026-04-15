@@ -20,7 +20,7 @@ RenderSettings:
   m_FogDensity: 0.01
   m_LinearFogStart: 0
   m_LinearFogEnd: 300
-  m_AmbientSkyColor: {r: 0.01763083, g: 0.02276018, b: 0.033018872, a: 1}
+  m_AmbientSkyColor: {r: 0.6150943, g: 0.6150943, b: 0.6150943, a: 1}
   m_AmbientEquatorColor: {r: 0.114, g: 0.125, b: 0.133, a: 1}
   m_AmbientGroundColor: {r: 0.047, g: 0.043, b: 0.035, a: 1}
   m_AmbientIntensity: 1
@@ -411,7 +411,7 @@ GameObject:
   - component: {fileID: 90646250}
   - component: {fileID: 90646249}
   - component: {fileID: 90646248}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: door
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1042,7 +1042,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 104923843}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: AttachPoint
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -2658,7 +2658,7 @@ GameObject:
   - component: {fileID: 259166555}
   - component: {fileID: 259166554}
   - component: {fileID: 259166553}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Calendar (1)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -4174,7 +4174,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!4 &407053827
 Transform:
   m_ObjectHideFlags: 0
@@ -5468,7 +5468,7 @@ GameObject:
   - component: {fileID: 654708821}
   - component: {fileID: 654708828}
   - component: {fileID: 654708827}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: flashlight
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -7029,7 +7029,7 @@ GameObject:
   - component: {fileID: 875404484}
   - component: {fileID: 875404483}
   - component: {fileID: 875404482}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: handle
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -7137,7 +7137,7 @@ GameObject:
   - component: {fileID: 903474657}
   - component: {fileID: 903474656}
   - component: {fileID: 903474655}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: calendar holder
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -7249,7 +7249,7 @@ GameObject:
   - component: {fileID: 911348293}
   - component: {fileID: 911348292}
   - component: {fileID: 911348291}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: Doorway
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -7290,8 +7290,8 @@ BoxCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Size: {x: 1, y: 1, z: 0.9598719}
-  m_Center: {x: 0, y: 0, z: 0.020064069}
+  m_Size: {x: 1, y: 1, z: 1.0039338}
+  m_Center: {x: 0, y: 0, z: -0.001966834}
 --- !u!23 &911348292
 MeshRenderer:
   m_ObjectHideFlags: 0
@@ -7904,6 +7904,26 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 3074471628601745017, guid: f6336ac4ac8b4d34bc5072418cdc62a0, type: 3}
+      propertyPath: m_RaycastMask.m_Bits
+      value: 2147483745
+      objectReference: {fileID: 0}
+    - target: {fileID: 4053579577978487484, guid: f6336ac4ac8b4d34bc5072418cdc62a0, type: 3}
+      propertyPath: m_PhysicsLayerMask.m_Bits
+      value: 65
+      objectReference: {fileID: 0}
+    - target: {fileID: 5456733348963664102, guid: f6336ac4ac8b4d34bc5072418cdc62a0, type: 3}
+      propertyPath: m_RaycastMask.m_Bits
+      value: 2147483745
+      objectReference: {fileID: 0}
+    - target: {fileID: 6436123941575367715, guid: f6336ac4ac8b4d34bc5072418cdc62a0, type: 3}
+      propertyPath: m_PhysicsLayerMask.m_Bits
+      value: 65
+      objectReference: {fileID: 0}
+    - target: {fileID: 8877177980677234388, guid: f6336ac4ac8b4d34bc5072418cdc62a0, type: 3}
+      propertyPath: m_InteractionLayers.m_Bits
+      value: 1
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -7918,7 +7938,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1003148839}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: hold point
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -8555,7 +8575,7 @@ GameObject:
   - component: {fileID: 1217396528}
   - component: {fileID: 1217396527}
   - component: {fileID: 1217396526}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: key
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -8857,7 +8877,7 @@ GameObject:
   - component: {fileID: 1312544023}
   - component: {fileID: 1312544022}
   - component: {fileID: 1312544021}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: Doorway (1)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -8898,8 +8918,8 @@ BoxCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Size: {x: 1, y: 1, z: 0.9387834}
-  m_Center: {x: 0, y: 0, z: -0.030608457}
+  m_Size: {x: 1, y: 1, z: 1.0016996}
+  m_Center: {x: 0, y: 0, z: 0.00084952515}
 --- !u!23 &1312544022
 MeshRenderer:
   m_ObjectHideFlags: 0
@@ -8965,7 +8985,7 @@ GameObject:
   - component: {fileID: 1332527576}
   - component: {fileID: 1332527575}
   - component: {fileID: 1332527574}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: lock
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -9073,7 +9093,7 @@ GameObject:
   - component: {fileID: 1340114178}
   - component: {fileID: 1340114177}
   - component: {fileID: 1340114176}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Bulb
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -9291,7 +9311,7 @@ GameObject:
   - component: {fileID: 1458215355}
   - component: {fileID: 1458215354}
   - component: {fileID: 1458215353}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: handle (1)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -9398,7 +9418,7 @@ GameObject:
   - component: {fileID: 1460002913}
   - component: {fileID: 1460002915}
   - component: {fileID: 1460002914}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Socket
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -10441,7 +10461,7 @@ GameObject:
   - component: {fileID: 1603890695}
   - component: {fileID: 1603890697}
   - component: {fileID: 1603890696}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: SpotLight
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -11648,7 +11668,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1919475672}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: lock and stuff
   m_TagString: Untagged
   m_Icon: {fileID: 0}
