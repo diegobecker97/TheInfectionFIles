@@ -7,12 +7,14 @@ using UnityEngine;
 public class KeypadController : MonoBehaviour
 {
     public string code = "1234";//default code 1234, change this to what you want the code to be
-    private string inputtedCode = "12";
+    private string inputtedCode = "";
     private Transform ScreenBase;
-    private TMP_Text keyPadCodeText;
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
+    public TextMeshPro keyPadCodeText;
+    private bool solved = false;
     void Start()
     {
+        inputtedCode = string.Empty;
+        keyPadCodeText.text = "";
         if (code.Length != 4)
         {
             throw new System.Exception("Keypad code must be 4 digits");
@@ -21,40 +23,44 @@ public class KeypadController : MonoBehaviour
         {
             throw new System.Exception("Keypad code must be a valid integer");
         }
-        
-        ScreenBase = transform.Find("ScreenBase");
-        if (ScreenBase != null)
-        {
-            keyPadCodeText = ScreenBase.GetChild(1).GetComponent<TMP_Text>();
-            keyPadCodeText.text = inputtedCode;
-        }
-
-        
     }
-
-    // Update is called once per frame
-    void Update()
+    private bool checkCode()
     {
-        //keyPadCodeText.text = inputtedCode;
-        keyPadCodeText.text = inputtedCode;
-        Debug.Log(inputtedCode);
-        if (inputtedCode == code)
+        if (inputtedCode.Equals(code))
         {
-            //code to unlock door goes here
+            Debug.Log("Correct code!");
+            return true;
+        }
+        else
+        {
+            Debug.Log("Wrong code!");
+            return false;
         }
     }
     private void KeyHandle(int num)
     {
         inputtedCode = inputtedCode + num;
+        keyPadCodeText.text = inputtedCode;
+        if (inputtedCode.Length == 4)
+        {
+            if (checkCode())
+            {
+                keyPadCodeText.color = Color.green;
+                solved = true;
+                //open door here
+            }
+            else
+            {
+                inputtedCode = "";
+                keyPadCodeText.text = inputtedCode;
+            }
+        }
     }
     public void KeyPressed(int num)
     {
-        KeyHandle(num);
-        //inputtedCode = inputtedCode + num;
-        //if (keyPadCodeText != null)
-        //{
-
-        //}
-        Debug.Log("Key " + num + " pressed");
+        if (!solved)
+        {
+            KeyHandle(num);
+        }
     }
 }
