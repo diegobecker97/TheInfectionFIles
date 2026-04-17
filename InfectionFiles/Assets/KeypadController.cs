@@ -8,9 +8,9 @@ public class KeypadController : MonoBehaviour
 {
     public string code = "1234";//default code 1234, change this to what you want the code to be
     private string inputtedCode = "";
-    private Transform ScreenBase;
     public TextMeshPro keyPadCodeText;
     private bool solved = false;
+    public GameObject Door;
     void Start()
     {
         inputtedCode = string.Empty;
@@ -48,6 +48,10 @@ public class KeypadController : MonoBehaviour
                 keyPadCodeText.color = Color.green;
                 solved = true;
                 //open door here
+                if (Door != null)
+                {
+                    Door.SetActive(false);
+                }
             }
             else
             {
