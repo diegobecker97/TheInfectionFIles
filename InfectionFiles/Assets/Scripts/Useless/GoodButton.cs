@@ -9,5 +9,6 @@ public class GoodButton : MonoBehaviour
     {
         Debug.Log("you won");
         friendSound.Play();
+        Destroy(door);
     }
 }

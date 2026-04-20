@@ -1,16 +1,25 @@
+using Unity.VisualScripting;
 using UnityEngine;
+using UnityEngine.ProBuilder.Shapes;
 
 public class ExitDoor : MonoBehaviour
 {
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
-    void Start()
+    public AudioSource friendSound;
+    public GameObject door;
+    public bool canLeave = false;
+    public void TriggerEnd()
     {
-        
+        Debug.Log("you won");
+        friendSound.Play();
+        Destroy(door);
+        canLeave = true;
     }
 
-    // Update is called once per frame
-    void Update()
+    private void OnTriggerEnter(Collider col)
     {
-        
+        if (col.tag == "Player" && canLeave)
+        {
+            Debug.Log("you left");
+        }
     }
 }
