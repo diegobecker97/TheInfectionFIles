@@ -8,11 +8,10 @@ public class ButtonBasement : MonoBehaviour
     public UnityEvent onRelease;
     GameObject presser;
     AudioSource sound;
-    public AudioSource friendSound;
+    
     bool isPressed;
 
     Vector3 startPosition;
-    public bool isGoodButton;
     
 
     void Start()
@@ -40,20 +39,6 @@ public class ButtonBasement : MonoBehaviour
             button.transform.localPosition = startPosition;
             onRelease.Invoke();
             isPressed = false;
-        }
-    }
-
-    public void triggerEnd()
-    {
-        if (isGoodButton)
-        {
-            
-        Debug.Log("you won");
-        }
-        else
-        {
-            Debug.Log("You died bro");
-            friendSound.Play();
         }
     }
 }
