@@ -1,3 +1,4 @@
+using System;
 using UnityEngine;
 
 public class LightController : MonoBehaviour
@@ -5,29 +6,43 @@ public class LightController : MonoBehaviour
     public Light light;
     float timer;
     float flickerTimerMax;
+    bool bFlicker = true;
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
-        flickerTimerMax = Random.Range(0.1f, 1f);
+        flickerTimerMax = UnityEngine.Random.Range(0.1f, 1f);
     }
 
     // Update is called once per frame
     void Update()
     {
-        timer += Time.deltaTime;
-        if (timer > flickerTimerMax)
+        if (bFlicker)
         {
-            if (light.enabled)
+            timer += Time.deltaTime;
+            if (timer > flickerTimerMax)
             {
-                light.enabled = false;
-                flickerTimerMax = Random.Range(0.1f, 1f);
+                if (light.enabled)
+                {
+                    light.enabled = false;
+                    flickerTimerMax = UnityEngine.Random.Range(0.1f, 1f);
+                }
+                else
+                {
+                    light.enabled = true;
+                    flickerTimerMax = 0.1f; ;
+                }
+                timer = 0;
             }
-            else
-            {
-                light.enabled = true;
-                flickerTimerMax = 0.1f; ;
-            }
-            timer = 0;
         }
+        
+    }
+
+    public void BulbPlacedInSocket(int i)
+    {
+        light.color = Color.magenta;
+        light.enabled = true;
+        light.intensity = 10.0f;
+        light.range = 20.0f;
+        bFlicker = false;
     }
 }
