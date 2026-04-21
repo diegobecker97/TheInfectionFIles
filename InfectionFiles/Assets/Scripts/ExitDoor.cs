@@ -17,9 +17,11 @@ public class ExitDoor : MonoBehaviour
 
     private void OnTriggerEnter(Collider col)
     {
+        //not working currently
         if (col.tag == "Player" && canLeave)
         {
-            Debug.Log("you left");
+            Debug.Log("you left"); 
+
         }
     }
 }
