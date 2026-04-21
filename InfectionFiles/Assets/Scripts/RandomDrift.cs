@@ -10,6 +10,8 @@ public class RandomDrift : MonoBehaviour
     private Vector3 targetPosition;
     private float timer;
 
+    public Material GlowMaterial;
+
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
@@ -34,5 +36,17 @@ public class RandomDrift : MonoBehaviour
     {
         Vector3 randomOffset = Random.insideUnitSphere * radius;
         targetPosition = startPosition + randomOffset;
+    }
+
+    public void Glow()
+    {
+        if (GlowMaterial)
+        {
+            foreach (Transform particle in transform)
+            {
+                Renderer renderer = particle.GetComponent<Renderer>();
+                renderer.material = GlowMaterial;
+            }
+        }
     }
 }

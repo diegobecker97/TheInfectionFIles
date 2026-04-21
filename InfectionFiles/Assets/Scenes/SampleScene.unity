@@ -519,6 +519,38 @@ Transform:
   - {fileID: 2012422400}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &59169378
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 59169379}
+  m_Layer: 0
+  m_Name: PostProcessing
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &59169379
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 59169378}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -6.515506, y: 2.9092577, z: -3.0700037}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 1794170566}
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &69834672
 GameObject:
   m_ObjectHideFlags: 0
@@ -1791,6 +1823,7 @@ MonoBehaviour:
   radius: 0.3
   speed: 0.5
   changeInterval: 0.3
+  GlowMaterial: {fileID: 2100000, guid: e82058709d186ea4b96b191a6d9bd376, type: 2}
 --- !u!1 &142840025
 GameObject:
   m_ObjectHideFlags: 0
@@ -9491,6 +9524,7 @@ MonoBehaviour:
   radius: 0.3
   speed: 0.5
   changeInterval: 0.3
+  GlowMaterial: {fileID: 2100000, guid: e82058709d186ea4b96b191a6d9bd376, type: 2}
 --- !u!1 &519133527
 GameObject:
   m_ObjectHideFlags: 0
@@ -10599,6 +10633,7 @@ MonoBehaviour:
   radius: 0.3
   speed: 0.5
   changeInterval: 0.3
+  GlowMaterial: {fileID: 2100000, guid: e82058709d186ea4b96b191a6d9bd376, type: 2}
 --- !u!1 &593876380
 GameObject:
   m_ObjectHideFlags: 0
@@ -19511,7 +19546,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: 31321ba15b8f8eb4c954353edc038b1d, type: 2}
+  - {fileID: 2100000, guid: ff707cb0ea5f4f542bfea2a83f0a4dd7, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -22284,6 +22319,54 @@ MonoBehaviour:
         m_TargetAssemblyTypeName: LightController, Assembly-CSharp
         m_MethodName: BulbPlacedInSocket
         m_Mode: 3
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
+      - m_Target: {fileID: 587167955}
+        m_TargetAssemblyTypeName: RandomDrift, Assembly-CSharp
+        m_MethodName: Glow
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
+      - m_Target: {fileID: 1994306372}
+        m_TargetAssemblyTypeName: RandomDrift, Assembly-CSharp
+        m_MethodName: Glow
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
+      - m_Target: {fileID: 134021569}
+        m_TargetAssemblyTypeName: RandomDrift, Assembly-CSharp
+        m_MethodName: Glow
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
+      - m_Target: {fileID: 504365961}
+        m_TargetAssemblyTypeName: RandomDrift, Assembly-CSharp
+        m_MethodName: Glow
+        m_Mode: 1
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
           m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
@@ -27088,6 +27171,77 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1789827968}
   m_Mesh: {fileID: 10202, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!1 &1794170565
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1794170566}
+  - component: {fileID: 1794170568}
+  - component: {fileID: 1794170567}
+  m_Layer: 0
+  m_Name: Post-process Volume
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1794170566
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1794170565}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 6.515506, y: -2.9092577, z: 3.0700037}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 59169379}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1794170567
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1794170565}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8b9a305e18de0c04dbd257a21cd47087, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  sharedProfile: {fileID: 11400000, guid: 33ad5011619c87e419e9aca9ca55a975, type: 2}
+  isGlobal: 0
+  blendDistance: 0
+  weight: 1
+  priority: 0
+--- !u!65 &1794170568
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1794170565}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 1, y: 1, z: 1}
+  m_Center: {x: 0, y: 0, z: 0}
 --- !u!1 &1794815996
 GameObject:
   m_ObjectHideFlags: 0
@@ -30260,6 +30414,7 @@ MonoBehaviour:
   radius: 0.3
   speed: 0.5
   changeInterval: 0.3
+  GlowMaterial: {fileID: 2100000, guid: e82058709d186ea4b96b191a6d9bd376, type: 2}
 --- !u!1 &2002275026
 GameObject:
   m_ObjectHideFlags: 0
@@ -31529,6 +31684,7 @@ MonoBehaviour:
   radius: 0.5
   speed: 1
   changeInterval: 0.2
+  GlowMaterial: {fileID: 0}
 --- !u!1 &2082883931
 GameObject:
   m_ObjectHideFlags: 0
@@ -36512,3 +36668,4 @@ SceneRoots:
   - {fileID: 1571899350}
   - {fileID: 750387692}
   - {fileID: 1682274838}
+  - {fileID: 59169379}
