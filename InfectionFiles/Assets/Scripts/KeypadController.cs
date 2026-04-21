@@ -10,7 +10,7 @@ public class KeypadController : MonoBehaviour
     private string inputtedCode = "";
     public TextMeshPro keyPadCodeText;
     private bool solved = false;
-    public GameObject Door;
+    public DoorController Door;
     void Start()
     {
         inputtedCode = string.Empty;
@@ -50,7 +50,7 @@ public class KeypadController : MonoBehaviour
                 //open door here
                 if (Door != null)
                 {
-                    Door.SetActive(false);
+                    Door.UnlockDoor();
                 }
             }
             else
