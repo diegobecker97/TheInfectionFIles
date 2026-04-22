@@ -1811,7 +1811,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 104923843}
-  m_Layer: 6
+  m_Layer: 0
   m_Name: AttachPoint
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -5183,7 +5183,7 @@ GameObject:
   - component: {fileID: 259166554}
   - component: {fileID: 259166553}
   - component: {fileID: 259166560}
-  m_Layer: 6
+  m_Layer: 0
   m_Name: Calendar (1)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -10687,7 +10687,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!4 &521238504
 Transform:
   m_ObjectHideFlags: 0
@@ -12358,7 +12358,7 @@ GameObject:
   - component: {fileID: 654708821}
   - component: {fileID: 654708828}
   - component: {fileID: 654708827}
-  m_Layer: 6
+  m_Layer: 0
   m_Name: flashlight
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -16742,7 +16742,7 @@ GameObject:
   - component: {fileID: 878869975}
   - component: {fileID: 878869977}
   - component: {fileID: 878869976}
-  m_Layer: 6
+  m_Layer: 0
   m_Name: Code
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -17170,7 +17170,7 @@ GameObject:
   - component: {fileID: 903474657}
   - component: {fileID: 903474656}
   - component: {fileID: 903474655}
-  m_Layer: 6
+  m_Layer: 0
   m_Name: calendar holder
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -19626,7 +19626,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1003148839}
-  m_Layer: 6
+  m_Layer: 0
   m_Name: hold point
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -22941,7 +22941,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!4 &1214484705
 Transform:
   m_ObjectHideFlags: 0
@@ -24280,7 +24280,7 @@ GameObject:
   - component: {fileID: 1340114178}
   - component: {fileID: 1340114177}
   - component: {fileID: 1340114176}
-  m_Layer: 6
+  m_Layer: 0
   m_Name: Bulb
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -27515,7 +27515,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!4 &1556893338
 Transform:
   m_ObjectHideFlags: 0
@@ -28686,7 +28686,7 @@ GameObject:
   - component: {fileID: 1603890695}
   - component: {fileID: 1603890697}
   - component: {fileID: 1603890696}
-  m_Layer: 6
+  m_Layer: 0
   m_Name: SpotLight
   m_TagString: Untagged
   m_Icon: {fileID: 0}
