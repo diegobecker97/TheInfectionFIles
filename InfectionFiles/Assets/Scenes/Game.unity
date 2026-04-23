@@ -9502,7 +9502,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: 5c342f621ce4ef544bab620929749d7f, type: 2}
+  - {fileID: 2100000, guid: 4022d6f0aaefb734f8a1aec40da97054, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -33314,16 +33314,16 @@ RectTransform:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 878869974}
-  m_LocalRotation: {x: 0.24340971, y: -0.6638914, z: -0.24340971, w: 0.6638914}
-  m_LocalPosition: {x: 0, y: 0, z: 0.214}
+  m_LocalRotation: {x: -0.24340971, y: 0.6638914, z: -0.24340971, w: 0.6638914}
+  m_LocalPosition: {x: 0, y: 0, z: -0.399}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 259166559}
-  m_LocalEulerAnglesHint: {x: 0, y: -90, z: -40.27}
+  m_LocalEulerAnglesHint: {x: 0, y: 90, z: -40.27}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 0.6, y: -0.051}
+  m_AnchoredPosition: {x: -0.62, y: -0.214}
   m_SizeDelta: {x: 1, y: 0.1}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &878869976
