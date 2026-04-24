@@ -4,7 +4,7 @@ using UnityEngine;
 public class CalenderController : MonoBehaviour
 {
     public TextMeshPro codeText;
-    public string code = "1121";
+    public string code = "";
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
