@@ -4,6 +4,11 @@ using UnityEngine;
 public class LightController : MonoBehaviour
 {
     public Light light;
+    public ParticleSystem particleSystem;
+    public GameObject lightBarStatic;
+    public GameObject lightBarPlaceable;
+    public Material GlowWhite;
+    public Material GlowUV;
     float timer;
     float flickerTimerMax;
     bool bFlicker = true;
@@ -44,5 +49,18 @@ public class LightController : MonoBehaviour
         light.intensity = 10.0f;
         light.range = 20.0f;
         bFlicker = false;
+        light.transform.position = new Vector3(light.transform.position.x - 0.68f, light.transform.position.y, light.transform.position.z);
+        if (particleSystem)
+        {
+            particleSystem.Stop();
+        }
+        if (lightBarStatic && GlowWhite)
+        {
+            lightBarStatic.GetComponent<Renderer>().material = GlowWhite;
+        }
+        if (lightBarPlaceable && GlowUV)
+        {
+            lightBarPlaceable.GetComponent<Renderer>().material = GlowUV;
+        }
     }
 }

@@ -50451,6 +50451,11 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   light: {fileID: 1930615229}
+  particleSystem: {fileID: 905238945}
+  lightBarStatic: {fileID: 297972026}
+  lightBarPlaceable: {fileID: 1996807442}
+  GlowWhite: {fileID: 2100000, guid: afbed24812f43ea49821853b30184e59, type: 2}
+  GlowUV: {fileID: 2100000, guid: 759853516e97bfe46ae7bb656283f4e8, type: 2}
 --- !u!1 &1203979433
 GameObject:
   m_ObjectHideFlags: 0
