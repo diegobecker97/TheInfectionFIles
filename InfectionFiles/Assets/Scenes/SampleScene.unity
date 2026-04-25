@@ -9712,7 +9712,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!4 &521238504
 Transform:
   m_ObjectHideFlags: 0
@@ -12966,7 +12966,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: ff707cb0ea5f4f542bfea2a83f0a4dd7, type: 2}
+  - {fileID: 2100000, guid: e6427734760055f4484fb41391a2b063, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -20528,6 +20528,11 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   light: {fileID: 1930615229}
+  particleSystem: {fileID: 0}
+  lightBarStatic: {fileID: 0}
+  lightBarPlaceable: {fileID: 0}
+  GlowWhite: {fileID: 0}
+  GlowUV: {fileID: 0}
 --- !u!1 &1203979433
 GameObject:
   m_ObjectHideFlags: 0
@@ -26881,7 +26886,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!114 &1682274836
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -27147,8 +27152,8 @@ BoxCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Size: {x: 1, y: 1, z: 1}
-  m_Center: {x: 0, y: 0, z: 0}
+  m_Size: {x: 2.0753229, y: 1.0556129, z: 1.0912958}
+  m_Center: {x: -0.5376614, y: 0.027806165, z: -0.0037731193}
 --- !u!23 &1695478653
 MeshRenderer:
   m_ObjectHideFlags: 0
@@ -27214,7 +27219,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: b43c2d48f745e754da8ba328c53163d4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  friendSound: {fileID: 2019774998}
+  goodFriendSound: {fileID: 2019774998}
+  badFriendSound: {fileID: 969964250}
   door: {fileID: 142840025}
   canLeave: 0
 --- !u!1 &1703928304
@@ -27386,7 +27392,7 @@ MonoBehaviour:
       m_Calls:
       - m_Target: {fileID: 1695478655}
         m_TargetAssemblyTypeName: ExitDoor, Assembly-CSharp
-        m_MethodName: TriggerEnd
+        m_MethodName: TriggerWin
         m_Mode: 1
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
@@ -27548,7 +27554,7 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1737914671}
-  m_Enabled: 1
+  m_Enabled: 0
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 593e71c5c60852b449c4193a0e7688e2, type: 3}
   m_Name: 
@@ -32777,9 +32783,9 @@ MonoBehaviour:
   onRelease:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 2082883937}
-        m_TargetAssemblyTypeName: BadButton, Assembly-CSharp
-        m_MethodName: TriggerEnd
+      - m_Target: {fileID: 1695478655}
+        m_TargetAssemblyTypeName: ExitDoor, Assembly-CSharp
+        m_MethodName: TriggerFail
         m_Mode: 1
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
@@ -32796,7 +32802,7 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 2082883931}
-  m_Enabled: 1
+  m_Enabled: 0
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: bdf6b3933a659a046b24a39af05a24d6, type: 3}
   m_Name: 
@@ -33542,9 +33548,9 @@ MonoBehaviour:
   onRelease:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 2137995549}
-        m_TargetAssemblyTypeName: BadButton, Assembly-CSharp
-        m_MethodName: TriggerEnd
+      - m_Target: {fileID: 1695478655}
+        m_TargetAssemblyTypeName: ExitDoor, Assembly-CSharp
+        m_MethodName: TriggerFail
         m_Mode: 1
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
@@ -33706,7 +33712,7 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 2137995543}
-  m_Enabled: 1
+  m_Enabled: 0
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: bdf6b3933a659a046b24a39af05a24d6, type: 3}
   m_Name: 

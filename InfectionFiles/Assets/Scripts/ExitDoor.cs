@@ -2,6 +2,7 @@ using Unity.VisualScripting;
 using UnityEngine;
 using UnityEngine.ProBuilder.Shapes;
 using UnityEngine.SceneManagement;
+using System.Collections;
 
 public class ExitDoor : MonoBehaviour
 {
@@ -21,7 +22,7 @@ public class ExitDoor : MonoBehaviour
     private void OnTriggerEnter(Collider col)
     {
         //not working currently
-        if (col.tag == "Player" && canLeave && !isLeaving)
+        if (col.transform.root.CompareTag("Player") && canLeave && !isLeaving)
         {
             isLeaving = true;
             Debug.Log("you left"); 
