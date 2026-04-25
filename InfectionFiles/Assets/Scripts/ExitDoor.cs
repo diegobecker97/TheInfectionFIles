@@ -11,6 +11,10 @@ public class ExitDoor : MonoBehaviour
     public GameObject door;
     bool canLeave = false;
     bool isLeaving = false;
+
+    public GameObject winUI;
+    public GameObject loseUI;
+
     public void TriggerWin()
     {
         Debug.Log("you won");
@@ -26,7 +30,7 @@ public class ExitDoor : MonoBehaviour
         {
             isLeaving = true;
             Debug.Log("you left"); 
-            StartCoroutine(LoadAfterSound(goodFriendSound));
+            StartCoroutine(LoadAfterSound(goodFriendSound, winUI));
         }
     }
 
@@ -34,12 +38,14 @@ public class ExitDoor : MonoBehaviour
     {
         Debug.Log("you failed");
         badFriendSound.Play();
-        StartCoroutine(LoadAfterSound(badFriendSound));
+        StartCoroutine(LoadAfterSound(badFriendSound, loseUI));
     }
 
-    IEnumerator LoadAfterSound(AudioSource audio)
+    IEnumerator LoadAfterSound(AudioSource audio, GameObject ui)
     {
         yield return new WaitWhile(() => audio.isPlaying);
+        ui.SetActive(true);
+        yield return new WaitForSeconds(4f); // 4 second to read ui
 
         SceneManager.LoadScene("MainMenu");
     }
