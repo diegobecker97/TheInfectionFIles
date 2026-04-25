@@ -12,6 +12,8 @@ public class ButtonBasement : MonoBehaviour
     bool isPressed;
 
     Vector3 startPosition;
+
+    bool hasBeenPressed;
     
 
     void Start()
@@ -19,6 +21,7 @@ public class ButtonBasement : MonoBehaviour
         sound = GetComponent<AudioSource>();
         isPressed = false;   
         startPosition = button.transform.localPosition;
+        hasBeenPressed = false;
     }
 
     private void OnTriggerEnter(Collider other)
@@ -30,15 +33,19 @@ public class ButtonBasement : MonoBehaviour
             onPress.Invoke();
             sound.Play();
             isPressed = true;
+            hasBeenPressed = true;
         }
     }
     private void OnTriggerExit(Collider other)
     {
         if (other.gameObject == presser)
         {
-            button.transform.localPosition = startPosition;
-            onRelease.Invoke();
-            isPressed = false;
+                button.transform.localPosition = startPosition;
+                if (!hasBeenPressed)
+            {
+                onRelease.Invoke();
+                isPressed = false;   
+            }
         }
     }
 }

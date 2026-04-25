@@ -1,16 +1,19 @@
 using Unity.VisualScripting;
 using UnityEngine;
 using UnityEngine.ProBuilder.Shapes;
+using UnityEngine.SceneManagement;
 
 public class ExitDoor : MonoBehaviour
 {
-    public AudioSource friendSound;
+    public AudioSource goodFriendSound;
+    public AudioSource badFriendSound;
     public GameObject door;
-    public bool canLeave = false;
-    public void TriggerEnd()
+    bool canLeave = false;
+    bool isLeaving = false;
+    public void TriggerWin()
     {
         Debug.Log("you won");
-        friendSound.Play();
+        goodFriendSound.Play();
         Destroy(door);
         canLeave = true;
     }
@@ -18,10 +21,26 @@ public class ExitDoor : MonoBehaviour
     private void OnTriggerEnter(Collider col)
     {
         //not working currently
-        if (col.tag == "Player" && canLeave)
+        if (col.tag == "Player" && canLeave && !isLeaving)
         {
+            isLeaving = true;
             Debug.Log("you left"); 
-
+            StartCoroutine(LoadAfterSound(goodFriendSound));
         }
     }
+
+    public void TriggerFail()
+    {
+        Debug.Log("you failed");
+        badFriendSound.Play();
+        StartCoroutine(LoadAfterSound(badFriendSound));
+    }
+
+    IEnumerator LoadAfterSound(AudioSource audio)
+    {
+        yield return new WaitWhile(() => audio.isPlaying);
+
+        SceneManager.LoadScene("MainMenu");
+    }
 }
+
