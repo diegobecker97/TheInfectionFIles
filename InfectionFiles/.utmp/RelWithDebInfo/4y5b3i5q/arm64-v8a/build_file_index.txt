@@ -1,0 +1,2 @@
+C:\Unity\delete\prod223_jnt38_dbe86_the-infection-files\InfectionFiles\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\src\main\cpp\CMakeLists.txt
+C:\Unity\delete\prod223_jnt38_dbe86_the-infection-files\InfectionFiles\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\src\main\cpp\GameActivity\CMakeLists.txt
